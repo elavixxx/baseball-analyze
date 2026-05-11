@@ -1,0 +1,2 @@
+Place your input baseball game video here.
+Expected filename: baseball_game.mp4

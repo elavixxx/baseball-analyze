@@ -1,0 +1,4 @@
+Place your trained YOLO model here.
+Expected filename: best.pt
+
+Download the pre-trained model from the link in README.md.
